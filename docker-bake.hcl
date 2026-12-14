@@ -7,7 +7,7 @@ variable "NODE_IMAGE" {
 }
 
 variable "DOCKER_IMAGE" {
-  default = "docker.io/library/docker:29.10.1-cli"
+  default = "docker.io/library/docker:29.10.2-cli"
 }
 
 variable "RUST_VERSION" {
