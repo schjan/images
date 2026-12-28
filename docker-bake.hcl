@@ -11,7 +11,7 @@ variable "DOCKER_IMAGE" {
 }
 
 variable "RUST_VERSION" {
-  default = "1.100.1"
+  default = "1.101.0"
 }
 
 variable "MISE_VERSION" {
