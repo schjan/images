@@ -15,7 +15,7 @@ variable "RUST_VERSION" {
 }
 
 variable "MISE_VERSION" {
-  default = "2026.12.21"
+  default = "2027.1.1"
 }
 
 variable "DOTNET_SDK_PACKAGE_VERSION" {
